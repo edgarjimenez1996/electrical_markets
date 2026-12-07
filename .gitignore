@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local data (raw downloads never go to git)
+data/
+*.parquet
+
+# Secrets and credentials
+.env
+*.json.key
+*credentials*.json
+service-account*.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
